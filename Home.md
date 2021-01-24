@@ -7,6 +7,9 @@ Minimum requirements is
 * enable half buffer transfer interrupts for DMA (RX and TX)
 * enable general interrrupts for UART
 
+
+`sfsdfsdf`
+
 `  OneWire oneWire = OneWire(&huart2);
   oneWirePtr = &oneWire;
   DallasTemperature ds = DallasTemperature(&oneWire);
