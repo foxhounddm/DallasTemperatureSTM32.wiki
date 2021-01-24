@@ -6,11 +6,12 @@ Minimum requirements is
 * configure DMA for RX and TX for that UART
 * enable half buffer transfer interrupts for DMA (RX and TX)
 * enable general interrrupts for UART
+* call OneWire methods form interupts
 
+## Code sample
+```c++
 
-`sfsdfsdf`
-
-`  OneWire oneWire = OneWire(&huart2);
+  OneWire oneWire = OneWire(&huart2);
   oneWirePtr = &oneWire;
   DallasTemperature ds = DallasTemperature(&oneWire);
 
@@ -25,7 +26,7 @@ Minimum requirements is
           float temperature = ds.getTempC(&addr);
       }
   }
-`
+```
 
 ## Wiring OneWire devices
 ![](https://github.com/foxhounddm/DallasTemperatureSTM32/blob/main/ow_wiring.jpg)
