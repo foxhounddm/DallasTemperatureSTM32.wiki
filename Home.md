@@ -8,6 +8,7 @@ Minimum requirements is
 * enable general interrrupts for UART
 * call OneWire methods form interupts
 
+### interrupt handling example
 ```c++
 void DMA1_Channel6_IRQHandler(void) {
     oneWirePtr->receiveHalfBuffer();
